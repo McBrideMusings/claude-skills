@@ -112,6 +112,8 @@ One issue at a time, top of the queue. The user can stop at any point — progre
 
 ### 3a. Route by what it needs
 
+**One sensible course is not an interview.** An item with one course — a parked branch waiting on a look, a question whose recommendation stands alone — gets its page shown, one line on what it does, and the course run in the same turn; the person stops it by replying. An ambiguous reply while one question is open answers that question with the recommended option.
+
 **`decision` — resolve here, now.** Present the issue (name, URL, unresolved question), then interview:
 
 - Plan test failed (missing facts, unknown files or scope) → ask targeted clarifying questions, one at a time in plain chat, never the `AskUserQuestion` tool. Read the codebase for anything the repo can answer; only ask for what it can't.
