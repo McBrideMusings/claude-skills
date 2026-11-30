@@ -132,9 +132,10 @@ permission or network layout the build doesn't ship — parks with the reason `h
 
 ## Human verification parks the item too
 
-When verification reports `BLOCKED` because only a person can check the result — a device, a
-look at a screen with no program access, a judgement by eye — park it with the reason `needs
-eyes: <what to look at>`.
+When only a person can check the result — a device, a look at a screen with no program access —
+and the pass has before-and-after shots of every changed state, land it and put the shots in the
+report; the person fixes forward. Park with `needs eyes: <what>` only when no shot can show the
+change (hardware, a real device's behaviour).
 
 `BLOCKED` on a fixture that contradicts the item ([`VERDICTS.md`](VERDICTS.md)) is a decision
 about the item's model. Decide it per §A decision nobody made.
