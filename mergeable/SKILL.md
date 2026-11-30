@@ -1,6 +1,6 @@
 ---
 name: mergeable
-description: "Get a blocked branch to mergeable, doing the work rather than offering: resolve merge conflicts, diagnose and fix red CI, respond to unaddressed PR feedback. On the default branch it sweeps every blocked branch you own. Triggers: 'the PR is red', 'CI is failing', 'conflicts', 'resolve failing tests', 'address the review comments', 'unstick my PRs'."
+description: "Get a blocked branch to mergeable, doing the work rather than offering: resolve merge conflicts, diagnose and fix red CI, respond to unaddressed PR feedback. On the default branch it sweeps every blocked branch you own. Triggers: 'the PR is red', 'CI is failing', 'conflicts', 'resolve failing tests', 'address the review comments', 'unstick my PRs', 'merge every branch', 'merge all', 'land everything'. A merge of many branches resolves each one through this skill's conflict procedure, build included, never a hand-written brief."
 ---
 
 # Mergeable

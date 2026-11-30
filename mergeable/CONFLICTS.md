@@ -144,6 +144,15 @@ those separately, at the end, with the question stated:
 Everything else is resolved. Answer per item; the merge stays open until you do.
 ```
 
+**Before committing a merge, list what the resolution dropped:**
+`python3 ~/.claude/skills/mergeable/tools/dropped-lines.py -C <worktree>` (no sha: the merge in
+progress). It prints every line either side added since the merge base that is nowhere in the
+result. A side cannot mean to delete a line it never saw, so on a stale branch each `gone` line on
+the base's side is almost always a drop: a match arm, a field, a call the other side added later.
+Restore every `gone` line, or name it with its reason in the hand-back (`dropped: <line> — <why>`).
+A `gone` line the hand-back does not name is a defect, whatever the compiler says: a catch-all arm
+or a default compiles over a deleted case.
+
 Then execute:
 
 ```
@@ -157,6 +166,9 @@ Merge commit message: `Merge <base> into <branch>`.
 ## Phase C6 — Verify
 
 - `git diff --check` — no conflict markers remain.
+- `python3 ~/.claude/skills/mergeable/tools/dropped-lines.py -C <worktree> <merge-sha>` — every
+  `gone` line is restored or named in the hand-back. A session that merges a resolution another
+  worker made runs this on that merge and compares it with the worker's list before merging it.
 - `git log --oneline -5` — show the result.
 - **Run the project's checks, and on the conflicted-merge path run them BEFORE committing.** Look
   for a single entry point first (`check` in package.json, a Makefile target, `just`/`task`);
